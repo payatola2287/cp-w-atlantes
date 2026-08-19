@@ -1,0 +1,18 @@
+{
+  "Name": "Atlantes Tower MVP",
+  "Author": "Payatola2287",
+  "Version": "1.0.0",
+  "Description": "Makes the Atlantes tower accessible and adds the Atlantes NPC.",
+  "UniqueID": "Payatola2287.AtlantesTower",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [],
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "FlashShifter.StardewValleyExpandedCP",
+      "IsRequired": true
+    }
+  ]
+}

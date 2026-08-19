@@ -1,0 +1,41 @@
+{
+  "Format": "2.9.0",
+  "CustomLocations": [
+    {
+      "Name": "Custom_AtlantesTower",
+      "FromMapFile": "assets/Custom_AtlantesTower.tmx"
+    }
+  ],
+  "Changes": [
+    {
+      "Action": "EditMap",
+      "Target": "Maps/Custom_GrampletonFields",
+      "MapTiles": [
+        {
+          "Position": { "X": 164, "Y": 29 },
+          "Layer": "Buildings",
+          "SetProperties": {
+            "Action": "Warp 8 24 Custom_AtlantesTower"
+          },
+          "RemoveProperties": ["Message"]
+        },
+        {
+          "Position": { "X": 165, "Y": 29 },
+          "Layer": "Buildings",
+          "SetProperties": {
+            "Action": "Warp 8 24 Custom_AtlantesTower"
+          },
+          "RemoveProperties": ["Message"]
+        },
+        {
+          "Position": { "X": 166, "Y": 29 },
+          "Layer": "Buildings",
+          "SetProperties": {
+            "Action": "Warp 8 24 Custom_AtlantesTower"
+          },
+          "RemoveProperties": ["Message"]
+        }
+      ]
+    }
+  ]
+}
