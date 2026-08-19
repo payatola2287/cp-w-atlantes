@@ -14,28 +14,76 @@
         {
           "Position": { "X": 164, "Y": 29 },
           "Layer": "Buildings",
-          "SetProperties": {
-            "Action": "Warp 8 24 Custom_AtlantesTower"
-          },
+          "SetProperties": { "Action": "Warp 8 24 Custom_AtlantesTower" },
           "RemoveProperties": ["Message"]
         },
         {
           "Position": { "X": 165, "Y": 29 },
           "Layer": "Buildings",
-          "SetProperties": {
-            "Action": "Warp 8 24 Custom_AtlantesTower"
-          },
+          "SetProperties": { "Action": "Warp 8 24 Custom_AtlantesTower" },
           "RemoveProperties": ["Message"]
         },
         {
           "Position": { "X": 166, "Y": 29 },
           "Layer": "Buildings",
-          "SetProperties": {
-            "Action": "Warp 8 24 Custom_AtlantesTower"
-          },
+          "SetProperties": { "Action": "Warp 8 24 Custom_AtlantesTower" },
           "RemoveProperties": ["Message"]
         }
       ]
+    },
+    {
+      "Action": "Load",
+      "Target": "Characters/{{ModId}}_Atlantes",
+      "FromFile": "assets/Characters/Atlantes.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "Portraits/{{ModId}}_Atlantes",
+      "FromFile": "assets/Portraits/Atlantes_Portrait.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "Characters/Dialogue/{{ModId}}_Atlantes",
+      "FromFile": "assets/Atlantes_Dialogue.json"
+    },
+    {
+      "Action": "Load",
+      "Target": "Characters/schedules/{{ModId}}_Atlantes",
+      "FromFile": "assets/Atlantes_Schedule.json"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "Entries": {
+        "{{ModId}}_Atlantes": {
+          "DisplayName": "Atlantes",
+          "BirthSeason": "Winter",
+          "BirthDay": 1,
+          "HomeRegion": "Other",
+          "Gender": "Male",
+          "Age": "Adult",
+          "Manner": "Neutral",
+          "SocialAnxiety": "Neutral",
+          "Optimism": "Neutral",
+          "CanSocialize": true,
+          "CanBeRomanced": false,
+          "Home": [
+            {
+              "ID": "Default",
+              "Location": "Custom_AtlantesTower",
+              "Tile": { "X": 5, "Y": 6 },
+              "Direction": "down"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "Entries": {
+        "{{ModId}}_Atlantes": "Interesting. Few bring me such things./64 66 335/A passable trinket./-5 -75 -79/I have no use for this./167/How curious.//"
+      }
     }
   ]
 }
